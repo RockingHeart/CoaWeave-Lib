@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\string_traits.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\string_traits.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\string_traits.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\string.impl.traits.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "string.impl.traits",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\impl\\string_traits.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "utility"
+                }
+            ]
+        }
+    ]
+}

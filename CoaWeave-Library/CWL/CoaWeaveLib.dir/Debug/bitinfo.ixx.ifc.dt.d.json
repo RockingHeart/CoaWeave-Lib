@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\utility\\bitinfo.ixx",
+        "ProvidedModule": "utility:bitinfo",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\vector\\impl\\impl.ixx",
+        "ProvidedModule": "vector.impl",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

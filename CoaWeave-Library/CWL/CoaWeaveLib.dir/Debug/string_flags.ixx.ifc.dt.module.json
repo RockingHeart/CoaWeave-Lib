@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\string_flags.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\string_flags.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\string_flags.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\string.impl.context.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "string.impl.context",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\impl\\string_flags.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "utility"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\symboltable\\impl\\impl.ixx",
+        "ProvidedModule": "symbol_table.impl",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

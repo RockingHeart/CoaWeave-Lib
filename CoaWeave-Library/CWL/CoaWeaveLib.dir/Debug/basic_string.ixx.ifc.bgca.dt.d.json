@@ -1,0 +1,63 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\impl\\basic_string.ixx",
+        "ProvidedModule": "string.impl.basic",
+        "Includes": [],
+        "ImportedModules": [
+            {
+                "Name": "string.impl.traits",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\string_traits.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "string.impl.context",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\string_flags.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "char_wrap",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\char_wrap.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "dast.vector",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\vector.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "vector.impl.traits",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\vector_traits.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\export.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:adder",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\adder.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:bitinfo",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\bitinfo.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:sequence_list",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\sequence_list.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:strutil",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\strutil.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:type_restion",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\type_restion.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "std",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\microsoft\\STL\\std.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "vector.impl.basic",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\basic_vector.ixx.ifc.bgca.dt"
+            }
+        ],
+        "ImportedHeaderUnits": []
+    }
+}

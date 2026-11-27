@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\string_core.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\string_core.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\string_core.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\string.impl.core.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "string.impl.core",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\impl\\string_core.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "string.impl.box"
+                },
+                {
+                    "logical-name": "string.impl.context"
+                },
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

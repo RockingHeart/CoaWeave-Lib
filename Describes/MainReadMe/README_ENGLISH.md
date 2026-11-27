@@ -42,7 +42,6 @@ English：[EnglishMD] <br>
 | vector | Implemented | Basics finalized 2026.5.22 | 3.0.2 |
 | filer | Implemented | 2026.5.27 | 1.0.2 |
 | block_allocator | Implemented | 2026.6.21 | 1.9.0 |
-| symbol_table | Implemented | 2026.7.25 | 2.0.0 |
 
 ## Performance Evaluation
 - string
@@ -117,8 +116,6 @@ Call chain:
 ### A: If it returns string_core, the explicit this type would be string_core. Since pointer() needs to be called from the explicit this inside const_string, and string_core has no pointer(), the call fails. <br> If it returns basic_string, the call chain requirement is satisfied.
 
 [Download]: https://github.com/RockingHeart/ConWeave-Lib/archive/refs/heads/main.zip
-
-[EnglishMD]: https://github.com/RockingHeart/ConWeave-Lib/blob/main/Describes/MainReadMe/README_ENGLISH.md
 
 [Source]: https://github.com/RockingHeart/ConWeave-Lib/tree/main/ConWeave-Library/Src
 [DevStandard]: https://github.com/RockingHeart/ConWeave-Lib/blob/main/Describes/DevStandard.md

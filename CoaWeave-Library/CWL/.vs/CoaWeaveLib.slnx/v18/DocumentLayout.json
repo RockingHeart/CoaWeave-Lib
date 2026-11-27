@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9563652F-5D49-385F-8F7F-475A0E4DC21A}|CoaWeaveLib.vcxproj|A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\Utility\\type_restion.ixx||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9563652F-5D49-385F-8F7F-475A0E4DC21A}|CoaWeaveLib.vcxproj|A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\Utility\\sequence_list.ixx||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9563652F-5D49-385F-8F7F-475A0E4DC21A}|CoaWeaveLib.vcxproj|A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\String\\Impl\\basic_string.ixx||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "type_restion.ixx",
+              "DocumentMoniker": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\Utility\\type_restion.ixx",
+              "RelativeDocumentMoniker": "..\\Src\\Utility\\type_restion.ixx",
+              "ToolTip": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\Utility\\type_restion.ixx",
+              "RelativeToolTip": "..\\Src\\Utility\\type_restion.ixx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001913|",
+              "WhenOpened": "2026-11-10T13:27:52.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "sequence_list.ixx",
+              "DocumentMoniker": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\Utility\\sequence_list.ixx",
+              "RelativeDocumentMoniker": "..\\Src\\Utility\\sequence_list.ixx",
+              "ToolTip": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\Utility\\sequence_list.ixx",
+              "RelativeToolTip": "..\\Src\\Utility\\sequence_list.ixx",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001913|",
+              "WhenOpened": "2026-11-10T13:27:38.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "basic_string.ixx",
+              "DocumentMoniker": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\String\\Impl\\basic_string.ixx",
+              "RelativeDocumentMoniker": "..\\Src\\String\\Impl\\basic_string.ixx",
+              "ToolTip": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\Src\\String\\Impl\\basic_string.ixx",
+              "RelativeToolTip": "..\\Src\\String\\Impl\\basic_string.ixx",
+              "ViewState": "AgIAAMEGAAAAAAAAAAApwMUGAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001913|",
+              "WhenOpened": "2026-11-07T09:40:28.975Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

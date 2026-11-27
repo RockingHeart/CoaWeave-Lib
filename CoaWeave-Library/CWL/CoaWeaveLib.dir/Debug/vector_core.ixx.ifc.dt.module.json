@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\vector_core.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\vector_core.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\vector_core.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\vector.impl.core.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "vector.impl.core",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\vector\\impl\\vector_core.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "vector.impl.box"
+                },
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

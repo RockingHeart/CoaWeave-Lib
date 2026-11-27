@@ -26,7 +26,7 @@ export namespace rest
 
 	template <typename Type>
 	concept size = std::is_unsigned_v<Type>
-		&& ::is_any_of_v<short, int, long, long long>;
+				   && ::is_any_of_v<short, int, long, long long>;
 
 	template <class AllocType>
 	concept allocator = requires(AllocType alloc) {

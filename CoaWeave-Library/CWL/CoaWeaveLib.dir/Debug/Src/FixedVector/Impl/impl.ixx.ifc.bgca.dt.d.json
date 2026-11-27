@@ -1,0 +1,27 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\fixedvector\\impl\\impl.ixx",
+        "ProvidedModule": "fixed_vector.impl",
+        "Includes": [],
+        "ImportedModules": [
+            {
+                "Name": "fixed_vector.impl.box",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\fixed_vector_box.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "fixed_vector.impl.core",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\fixed_vector_core.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "fixed_vector.impl.traits",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\fixed_vector_traits.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "fixed_vector.impl.basic",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\basic_fixed_vector.ixx.ifc.bgca.dt"
+            }
+        ],
+        "ImportedHeaderUnits": []
+    }
+}

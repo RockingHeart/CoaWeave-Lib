@@ -1,0 +1,44 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\dast.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\dast.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\dast.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\cwlib-dast.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "cwlib:dast",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\export\\dast.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "dast.string"
+                },
+                {
+                    "logical-name": "dast.fixed_vector"
+                },
+                {
+                    "logical-name": "dast.vector"
+                },
+                {
+                    "logical-name": "dast.symbol_table"
+                },
+                {
+                    "logical-name": "dast.memory_mapping"
+                },
+                {
+                    "logical-name": "dast.plmem_holder"
+                },
+                {
+                    "logical-name": "dast.allocator"
+                }
+            ]
+        }
+    ]
+}

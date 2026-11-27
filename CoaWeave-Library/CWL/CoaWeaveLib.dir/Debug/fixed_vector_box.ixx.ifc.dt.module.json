@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\fixed_vector_box.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\fixed_vector_box.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\fixed_vector_box.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\fixed_vector.impl.box.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "fixed_vector.impl.box",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\fixedvector\\impl\\fixed_vector_box.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

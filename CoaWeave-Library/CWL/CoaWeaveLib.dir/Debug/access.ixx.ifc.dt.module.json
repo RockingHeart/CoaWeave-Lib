@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\access.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\access.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\access.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\sys.access.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "sys.access",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\filer\\impl\\access.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

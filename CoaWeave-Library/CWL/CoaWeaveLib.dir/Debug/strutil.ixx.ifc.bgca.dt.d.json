@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\utility\\strutil.ixx",
+        "ProvidedModule": "utility:strutil",
+        "Includes": [],
+        "ImportedModules": [
+            {
+                "Name": "std",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\microsoft\\STL\\std.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:type_restion",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\type_restion.ixx.ifc.bgca.dt"
+            }
+        ],
+        "ImportedHeaderUnits": []
+    }
+}

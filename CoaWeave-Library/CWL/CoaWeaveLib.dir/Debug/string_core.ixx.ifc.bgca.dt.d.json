@@ -1,0 +1,27 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\impl\\string_core.ixx",
+        "ProvidedModule": "string.impl.core",
+        "Includes": [],
+        "ImportedModules": [
+            {
+                "Name": "string.impl.box",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\string_box.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "string.impl.context",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\string_flags.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "std",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\microsoft\\STL\\std.ixx.ifc.bgca.dt"
+            },
+            {
+                "Name": "utility:bitinfo",
+                "BMI": "A:\\Important\\CoaWeave-Lib\\CoaWeave-Library\\CWL\\CoaWeaveLib.dir\\Debug\\bitinfo.ixx.ifc.bgca.dt"
+            }
+        ],
+        "ImportedHeaderUnits": []
+    }
+}

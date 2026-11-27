@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\basic_string.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\basic_string.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\basic_string.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\string.impl.basic.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "string.impl.basic",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\impl\\basic_string.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "string.impl.traits"
+                },
+                {
+                    "logical-name": "string.impl.context"
+                },
+                {
+                    "logical-name": "char_wrap"
+                },
+                {
+                    "logical-name": "dast.vector"
+                },
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\plmem_holder.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\plmem_holder.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\plmem_holder.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\dast.plmem_holder.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "dast.plmem_holder",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\allocator\\component\\plmem_holder.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

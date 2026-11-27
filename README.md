@@ -1,6 +1,6 @@
 # 此项目为CoalesceWeave：汇智与编织的库，利用现代C++（C++17起包含之前）语法特性实现。
 
-## 正在实现String
+## The [ENGLISH]
 
 * 快速了解这个项目
     - 项目源码：[Source]
@@ -41,7 +41,6 @@
 | vector | 已实现 | 2026.5.22完善基础 | 3.0.2 |
 | filer | 已实现 | 2026.5.27 | 1.0.2 |
 | block_allocator | 已实现 | 2026.6.21 | 1.9.0 |
-| symbol_table | 已实现 | 2026.7.25 | 2.0.0 |
 
 ## 此项目仅兼容MSVC：由于此项目为纯模块实现，除MSVC以外的两大家编译器相关支持比较不完善，且项目部分代码使用了MSVC扩展。
 
@@ -112,6 +111,8 @@ constexpr basic_string operator+(this basic_string& self, ArgsType&&... args)
     ConstStringOfImpl: Call(ExplicitThis) -> MemFun(ExplicitThis::Pointer)
 ```
 ### A：如果返回string_core，因const_string的显式this参数类型要求具有pointer成员函数（若是string_core，stirng_core无pointer成员，不满足约束，故而查找不到const_string），若返回basic_string，则满足约束与形式调用链要求。
+
+[ENGLISH]: https://github.com/RockingHeart/ConWeave-Lib/blob/main/Describes/MainReadMe/README_ENGLISH.md
 
 [Download]: https://github.com/RockingHeart/ConWeave-Lib/archive/refs/heads/main.zip
 

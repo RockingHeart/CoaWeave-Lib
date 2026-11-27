@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\string.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\string.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\string.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\dast.string.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "dast.string",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\string\\string.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "string.impl"
+                },
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "utility"
+                }
+            ]
+        }
+    ]
+}

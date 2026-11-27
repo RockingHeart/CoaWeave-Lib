@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\memory_mapping.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\memory_mapping.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\memory_mapping.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\dast.memory_mapping.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "dast.memory_mapping",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\allocator\\component\\memory_mapping.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

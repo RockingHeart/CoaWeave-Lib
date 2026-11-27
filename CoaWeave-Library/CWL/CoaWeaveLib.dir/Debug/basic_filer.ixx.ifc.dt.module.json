@@ -1,0 +1,44 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\basic_filer.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\basic_filer.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\basic_filer.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\filer.basic.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "filer.basic",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\filer\\impl\\basic_filer.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "sys.filoader"
+                },
+                {
+                    "logical-name": "sys.adapt_loader"
+                },
+                {
+                    "logical-name": "sys.access"
+                },
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "windows.h",
+                    "source-path": "c:\\program files (x86)\\windows kits\\10\\include\\10.0.28000.0\\um\\windows.h",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                }
+            ]
+        }
+    ]
+}

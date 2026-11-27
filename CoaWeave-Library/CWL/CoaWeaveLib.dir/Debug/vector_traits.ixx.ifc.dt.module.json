@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\vector_traits.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\vector_traits.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\vector_traits.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\vector.impl.traits.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "vector.impl.traits",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\vector\\impl\\vector_traits.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

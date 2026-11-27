@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\Src\\SymbolTable\\Impl\\impl.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\Src\\SymbolTable\\Impl\\impl.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\Src\\SymbolTable\\Impl\\impl.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\Src\\SymbolTable\\Impl\\symbol_table.impl.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "symbol_table.impl",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\symboltable\\impl\\impl.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "symbol_table.impl.core"
+                },
+                {
+                    "logical-name": "symbol_table.impl.basic"
+                }
+            ]
+        }
+    ]
+}

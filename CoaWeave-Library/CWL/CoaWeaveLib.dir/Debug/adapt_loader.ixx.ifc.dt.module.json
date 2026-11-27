@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\adapt_loader.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\adapt_loader.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\adapt_loader.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\sys.adapt_loader.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "sys.adapt_loader",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\filer\\impl\\adapt_loader.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "sys.filoader"
+                },
+                {
+                    "logical-name": "sys.access"
+                },
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "windows.h",
+                    "source-path": "c:\\program files (x86)\\windows kits\\10\\include\\10.0.28000.0\\um\\windows.h",
+                    "lookup-method": "include-angle",
+                    "unique-on-source-path": true
+                }
+            ]
+        }
+    ]
+}

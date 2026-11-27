@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\char_wrap.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\char_wrap.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\char_wrap.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\char_wrap.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "char_wrap",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\wrap\\char_wrap.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

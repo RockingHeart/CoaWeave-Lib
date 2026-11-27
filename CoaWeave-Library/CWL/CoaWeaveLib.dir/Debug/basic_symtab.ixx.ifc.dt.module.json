@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\basic_symtab.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\basic_symtab.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\basic_symtab.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\symbol_table.impl.basic.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "symbol_table.impl.basic",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\symboltable\\impl\\basic_symtab.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "symbol_table.impl.core"
+                }
+            ]
+        }
+    ]
+}

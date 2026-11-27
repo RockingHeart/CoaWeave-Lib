@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\basic_vector.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\basic_vector.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\basic_vector.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\vector.impl.basic.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "vector.impl.basic",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\vector\\impl\\basic_vector.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "vector.impl.core"
+                },
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

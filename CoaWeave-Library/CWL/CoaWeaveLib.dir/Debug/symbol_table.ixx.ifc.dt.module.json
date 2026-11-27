@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\symbol_table.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\symbol_table.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\symbol_table.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\dast.symbol_table.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "dast.symbol_table",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\symboltable\\symbol_table.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "symbol_table.impl"
+                },
+                {
+                    "logical-name": "std"
+                },
+                {
+                    "logical-name": "utility"
+                }
+            ]
+        }
+    ]
+}

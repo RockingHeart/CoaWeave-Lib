@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CoaWeaveLib.dir\\Debug\\filer.obj",
+            "outputs": [
+                "CoaWeaveLib.dir\\Debug\\filer.ixx.ifc.dt.module.json",
+                "CoaWeaveLib.dir\\Debug\\filer.ixx.ifc.dt.d.json",
+                "CoaWeaveLib.dir\\Debug\\sys.filer.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "sys.filer",
+                    "source-path": "a:\\important\\coaweave-lib\\coaweave-library\\src\\filer\\filer.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "utility"
+                },
+                {
+                    "logical-name": "filer.basic"
+                },
+                {
+                    "logical-name": "sys.filoader"
+                },
+                {
+                    "logical-name": "sys.reader"
+                },
+                {
+                    "logical-name": "sys.writer"
+                },
+                {
+                    "logical-name": "sys.access"
+                }
+            ]
+        }
+    ]
+}
