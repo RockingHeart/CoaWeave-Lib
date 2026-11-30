@@ -1,15 +1,13 @@
 export module string.impl.box;
 
-import string.impl.traits;
-import string.impl.context;
-
 import std;
 import utility;
 
+import string.impl.traits;
+import string.impl.context;
+
 using namespace traits;
 using namespace bitinfo;
-
-export using ::string_mode;
 
 template<size_t>
 struct bandwidth_calculator {

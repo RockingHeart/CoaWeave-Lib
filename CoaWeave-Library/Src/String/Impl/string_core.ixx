@@ -1,11 +1,9 @@
 export module string.impl.core;
 
-import string.impl.box;
-import string.impl.context;
-
 import std;
 
-export using ::string_mode;
+import string.impl.box;
+import string.impl.context;
 
 export template <class BasicString, class StringTraits>
 	requires (

@@ -1,8 +1,7 @@
 export module char_wrap;
 
-import utility;
-
 import std;
+import utility;
 
 export namespace wrap
 {

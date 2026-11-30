@@ -1,9 +1,9 @@
 export module dast.string;
 
-export import string.impl;
-
 import std;
 import utility;
+
+import string.impl;
 
 template <rest::character CharType>
 using primary_traits = traits::string_traits <

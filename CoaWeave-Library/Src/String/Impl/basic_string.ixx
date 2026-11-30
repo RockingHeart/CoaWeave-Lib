@@ -1,13 +1,12 @@
 export module string.impl.basic;
 
+import std;
+import utility;
+
 import string.impl.traits;
 import string.impl.context;
-import char_wrap;
 
 import dast.vector;
-
-import utility;
-import std;
 
 template <class Traits>
 concept string_traits_type = requires {

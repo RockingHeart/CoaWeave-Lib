@@ -1,10 +1,9 @@
 export module vector.impl.basic;
 
-import vector.impl.core;
-
 import std;
 
-export using ::vector_mode;
+import vector.impl.core;
+import vector.impl.span;
 
 export template <class VectorTraits, std::size_t BufSize>
 class basic_vector :
@@ -21,10 +20,12 @@ public:
     using const_pointer_t = typename core_t::const_pointer_t;
     using size_t          = typename core_t::size_t;
 
+protected:
     using alloc_t      = typename core_t::alloc_t;
     using sequence_t   = typename core_t::sequence_t;
     using box_data_t   = typename core_t::box_data;
     using box_buffer_t = typename core_t::box_buffer;
+    using span         = vector_span<value_t, size_t>;
 
 public:
 
@@ -127,9 +128,28 @@ public:
     }
 
     constexpr bool pop_back()
-        noexcept(noexcept(core_t::pop_out_from_data()))
+        noexcept(noexcept(core_t::pop_out_from_data(1)))
     {
-        return core_t::pop_out_from_data();
+        if constexpr (core_t::buffer_size) {
+            if (core_t::value.mode == vector_mode::cache) {
+                if (core_t::value.buffer.pop_back()) {
+                    return;
+                }
+            }
+        }
+        return core_t::pop_out_from_data(1);
+    }
+
+    constexpr bool pop_back(size_t num)
+        noexcept(noexcept(core_t::pop_out_from_data(0ull)))
+    {
+        if constexpr (core_t::buffer_size) {
+            if (core_t::value.mode == vector_mode::cache) {
+                core_t::value.buffer.pop_back(num);
+                return;
+            }
+        }
+        return core_t::pop_out_from_data(num);
     }
 
 public:
@@ -138,6 +158,15 @@ public:
 		noexcept(noexcept(core_t::resize_impl(size)))
 	{
         return core_t::resize_impl(size);
+    }
+
+    constexpr span truncate(size_t begin, size_t end)
+    {
+        if (begin > end) {
+            return {};
+        }
+        pointer_t addr = core_t::begin();
+        return { addr + begin, addr + end };
     }
 
 public:

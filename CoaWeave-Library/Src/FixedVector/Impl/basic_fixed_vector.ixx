@@ -1,8 +1,8 @@
 export module fixed_vector.impl.basic;
 
-import fixed_vector.impl.core;
-
 import std;
+
+import fixed_vector.impl.core;
 
 export template <class Traits, std::size_t Size>
 class basic_fixed_vec :
@@ -65,9 +65,16 @@ public:
 		return core_t::push_element(std::forward<value_t&&>(value));
 	}
 
-	constexpr bool pop_back() noexcept(core_t::pop_element())
+	constexpr bool pop_back()
+		noexcept(core_t::pop_element(1))
 	{
-		return core_t::pop_element();
+		return core_t::pop_element(1);
+	}
+
+	constexpr bool pop_back(size_t num)
+		noexcept(core_t::pop_element(num))
+	{
+		return core_t::pop_element(num);
 	}
 
 	constexpr bool unchcked_push_back(value_t&& value)
@@ -79,7 +86,13 @@ public:
 	constexpr bool unchcked_pop_back()
 		noexcept(noexcept(core_t::unchcked_pop_element()))
 	{
-		return core_t::unchcked_pop_element();
+		return core_t::unchcked_pop_element(1);
+	}
+
+	constexpr bool unchcked_pop_back(size_t num)
+		noexcept(noexcept(core_t::unchcked_pop_element(num)))
+	{
+		return core_t::unchcked_pop_element(num);
 	}
 
 public:
@@ -185,7 +198,8 @@ public:
 
 };
 
-template <class Traits> class basic_fixed_vec<Traits, 0> {
+template <class Traits> class basic_fixed_vec<Traits, 0>
+{
 private:
 	using traits = Traits;
 

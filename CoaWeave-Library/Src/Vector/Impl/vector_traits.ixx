@@ -1,8 +1,7 @@
 export module vector.impl.traits;
 
-import utility;
-
 import std;
+import utility;
 
 export namespace traits
 {

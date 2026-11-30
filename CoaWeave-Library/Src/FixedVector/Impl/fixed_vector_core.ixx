@@ -1,8 +1,8 @@
 export module fixed_vector.impl.core;
 
-import fixed_vector.impl.box;
-
 import std;
+
+import fixed_vector.impl.box;
 
 export template <class Traits, std::size_t Size>
 class fixed_vec_core :
@@ -225,29 +225,32 @@ protected:
 		return true;
 	}
 
-	constexpr void unchcked_pop_element()
+	constexpr void unchcked_pop_element(size_t num)
 		noexcept (
 			box_t::trivial_copy ||
 			std::is_nothrow_destructible_v<value_t>
 		)
 	{
-		box_t::size -= 1;
 		if constexpr (!box_t::trivial_copy) {
-			pointer_t pointer = box_t::pointer();
-			pointer[box_t::size].~value_t();
+			size_t size = box_t::size;
+			deconstruct(size - num, size);
 		}
+		box_t::size -= num;
 	}
 
-	constexpr bool pop_element()
+	constexpr bool pop_element(size_t num)
 		noexcept (
 			box_t::trivial_copy ||
-			unchcked_pop_element()
+			std::is_nothrow_destructible_v<value_t>
 		)
 	{
-		if (!box_t::size) {
+		if (box_t::size == 0) {
 			return false;
 		}
-		unchcked_pop_element();
+		if (num > box_t::size) {
+			return false;
+		}
+		unchcked_pop_element(num);
 		return true;
 	}
 

@@ -1,12 +1,9 @@
 export module vector.impl.box;
 
-import vector.impl.traits;
-
 import std;
-
 import dast.fixed_vector;
 
-export using ::vector_mode;
+import vector.impl.traits;
 
 export template <
     class    VectorTraits,
@@ -44,7 +41,8 @@ protected:
     using box_buffer = fixed_vector<buffer_size>;
 
     template <size_t buffer_size>
-    struct box {
+    struct box
+    {
         union {
             fixed_vector<buffer_size> buffer;
             box_data                  data;
@@ -57,7 +55,8 @@ protected:
     };
 
     template <>
-    struct box<0> {
+    struct box<0>
+    {
         box_data data;
         constexpr  box() noexcept {};
         constexpr ~box() noexcept {};

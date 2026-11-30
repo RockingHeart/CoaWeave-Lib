@@ -1,10 +1,8 @@
 export module vector.impl.core;
 
-import vector.impl.box;
-
 import std;
 
-export using ::vector_mode;
+import vector.impl.box;
 
 export template <class VectorTraits, std::size_t BufSize>
 class vector_core :
@@ -306,11 +304,7 @@ protected:
             vec_data.curent - vec_data.origin
         );
         resize_impl(size);
-        construct (
-            begin(),
-            data_origin,
-            data_curent
-        );
+        construct(begin(), data_origin, data_curent);
     }
 
     constexpr void assign(const vector_core& vec)
@@ -365,8 +359,8 @@ protected:
     }
 
     constexpr void deconstruct (box_data_t& data,
-								size_t begin,
-								size_t end)
+								size_t      begin,
+								size_t      end)
 		noexcept(std::is_nothrow_destructible_v<value_t>)
 	{
         for (; begin < end; ++begin) {
@@ -480,7 +474,7 @@ protected:
 
 protected:
 
-    constexpr bool pop_out_from_data()
+    constexpr bool pop_out_from_data(size_t num)
         noexcept (
 			box_t::trivial_copy ||
 			std::is_nothrow_destructible_v<value_t>
@@ -490,10 +484,15 @@ protected:
         if (data.curent == data.origin) {
             return false;
         }
-        if constexpr (!box_t::trivial_copy) {
-            (data.curent - 1)->~value_t();
+        pointer_t target = data.curent - num;
+        if (target < data.origin) {
+            return false;
         }
-        --data.curent;
+        if constexpr (!box_t::trivial_copy) {
+            size_t size = vector_size();
+            deconstruct(size - num, size);
+        }
+        data.curent -= num;
         return true;
     }
 };
